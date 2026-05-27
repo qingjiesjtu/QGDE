@@ -1,0 +1,38 @@
+{
+  "description": "Processed numeric token-count statistics for QGDE reproduction.",
+  "source": {
+    "name": "mC4_fr70_EN10_FR70_ZH10_JA10",
+    "processed_file": "data/processed/source_mc4_fr70_id_ratio.csv",
+    "mixture_percent": {
+      "EN": 10,
+      "FR": 70,
+      "ZH": 10,
+      "JA": 10
+    },
+    "count_sum": 2064174104
+  },
+  "target": {
+    "name": "OSCAR_uniform_EN25_FR25_ZH25_JA25",
+    "processed_file": "data/processed/target_oscar_uniform_id_ratio.csv",
+    "mixture_percent": {
+      "EN": 25,
+      "FR": 25,
+      "ZH": 25,
+      "JA": 25
+    },
+    "count_sum": 8600707345
+  },
+  "default_reproduction_parameters": {
+    "quantile_grid": "0.05:0.05:0.95",
+    "K_min": 3,
+    "K_max": 14,
+    "h_x": 0.03,
+    "h_y": 0.12,
+    "qac_h_y": 0.12,
+    "max_neighbors": 128,
+    "fit_sample_size": 80000,
+    "qac_eval_sample_size": 100000,
+    "fit_seed": 47,
+    "qac_seed": 1047
+  }
+}
