@@ -1,6 +1,6 @@
 # Quantile-Guided Density Estimation
 
-This package provides an anonymized reproduction of the core QGDE workflow.
+This package provides a reproduction of the core QGDE workflow.
 
 ## What Is Included
 
